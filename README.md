@@ -113,3 +113,7 @@ The engine matched the best possible result in 9 of 10 cases, in 1.3 to 4 second
 - The demo sign-in is one click. Set `DEMO_LOGIN=false` to require passwords. Real use would need individual accounts.
 - Sunday offs are shared within a month, not tracked across months.
 - Not built: notifications, pod lead approval, Google Sheets export and side-by-side comparison of alternative plans.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
