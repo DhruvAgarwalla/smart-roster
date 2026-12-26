@@ -69,7 +69,7 @@ The brief leaves these open. The ones marked * can be changed in Setup.
 - Working on a company holiday earns one comp-off, valid for 60 days.*
 - The holiday list and comp-off policy are samples, not legal advice.
 
-## How we think about it
+## How I think about it:
 
 **1. How did you model employees, brands, processes, pods, and their relationships?**
 The unit being scheduled is a *brand-process*, such as Customer Support for one brand. It holds the operating calendar, minimum staff, hours and load. Assignments link people to brand-processes with optional dates. Brands and people each belong to a pod. The brand's operating calendar and a person's working schedule are separate, so neither is inferred from the other.
