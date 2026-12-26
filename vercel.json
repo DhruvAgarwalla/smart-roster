@@ -1,1 +1,4 @@
-{ "crons": [{ "path": "/api/keepalive", "schedule": "30 3 * * *" }] }
+{
+  "regions": ["bom1"],
+  "crons": [{ "path": "/api/keepalive", "schedule": "30 3 * * *" }]
+}

@@ -4,6 +4,8 @@ Plans monthly rosters for a team that covers many brands, checks them against ev
 
 The sample data has 37 people, 25 brands, 4 pods and 5 processes. All names are fictional.
 
+**Live app:** https://smart-roster-three.vercel.app (one-click demo sign-in, no password)
+
 ## Try it
 
 Choose **Continue as operations manager**. Then:
@@ -37,6 +39,8 @@ Open http://localhost:3000. With no settings, data is kept in `.data/db.json`.
 2. Import this repository in Vercel.
 3. Add the variables from `.env.example`: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` (the project's secret key), `SESSION_SECRET` and `CRON_SECRET`.
 4. Deploy and open the site. The first sign-in fills in the sample data.
+
+`vercel.json` runs the server in Mumbai (`bom1`). Change it to the region nearest your Supabase project, because each action makes several database requests.
 
 Free Supabase projects can pause after a week with little activity. `vercel.json` sends one request a day to reduce that risk; it is not a guarantee.
 
