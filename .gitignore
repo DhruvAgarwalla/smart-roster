@@ -1,0 +1,29 @@
+# Installed packages and build output
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local data
+.data/
+
+# Secrets. .env.example is safe to share and is kept.
+.env
+.env.*
+!.env.example
+
+# Test output
+test-results/
+playwright-report/
+
+# Vercel, editor and system files
+.vercel/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Recreated by Next.js each time it runs
+AGENTS.md
+CLAUDE.md
